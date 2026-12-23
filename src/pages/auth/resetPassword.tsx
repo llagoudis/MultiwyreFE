@@ -9,7 +9,7 @@ const ResetPassword = () => {
   return (
     <div className="fixed inset-0 flex h-screen w-full items-center justify-center overflow-y-auto bg-black">
       <div className=" flex max-w-[467px] flex-col items-center gap-4 rounded-md bg-white p-10">
-        <div className=" ml-auto h-44 w-44 rounded-full bg-[#f6eedc] p-4">
+        <div className="h-44 w-44 rounded-full bg-[#f6eedc] p-4">
           <Image
             className=" h-full w-full"
             src={ForgotPasswordImage}
