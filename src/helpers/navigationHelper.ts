@@ -12,6 +12,7 @@ export function goToDashboard(reason?: string) {
       // "/buy/success",
       "/auth/signup",
       "/auth/login",
+      "/auth/forgotPassword",
       /^\/ecompayment\/[^/]+$/,
       /^\/invoices\/[^/]+$/,
       "EcomInvoicePayTwo",
