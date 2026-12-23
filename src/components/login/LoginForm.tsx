@@ -224,7 +224,7 @@ const LoginForm: React.FC = () => {
                 </div>
               </>
             )}
-            {/* {!showEmailField && (
+            {!showEmailField && (
               <div className=" mb-4">
                 <Link
                   className="text-sm font-medium text-blue-600"
@@ -233,7 +233,7 @@ const LoginForm: React.FC = () => {
                   Forgot password
                 </Link>
               </div>
-            )} */}
+            )}
 
             <div className="grid grid-flow-col ">
               {!showEmailField && (

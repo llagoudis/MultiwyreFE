@@ -36,6 +36,7 @@ const MyApp: AppType = ({ Component, pageProps }) => {
       // "/buy/success",
       "/auth/signup",
       "/auth/login",
+      "/auth/forgotPassword",
       /^\/ecompayment\/[^/]+$/,
       /^\/invoices\/[^/]+$/,
       "EcomInvoicePayTwo",
